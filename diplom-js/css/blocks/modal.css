@@ -1,0 +1,98 @@
+.modal {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--layer-4);
+  background-color: #000;
+  color: #fff;
+}
+
+.modal--close {
+  display: none;
+}
+
+@media (width > 680px) {
+  .modal {
+    min-height: 40px;
+  }
+}
+
+@media (width <= 680px) {
+  .modal {
+    min-height: 25px;
+  }
+}
+
+.modal__inner {
+  position: relative;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.modal__inner-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+
+.modal__link {
+  color: #fff;
+  text-decoration: underline;
+  transition: color var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .modal__link:hover {
+    color: #8f8d8d;
+  }
+}
+
+.modal__link:active {
+  color: #5c5a5a;
+}
+
+@media (width > 992px) {
+  .modal__text {
+    font-size: 14px;
+  }
+
+  .modal__link {
+    font-size: 14px;
+  }
+}
+
+@media (width <= 992px) {
+  .modal__text {
+    font-size: 12px;
+  }
+
+  .modal__link {
+    font-size: 12px;
+  }
+}
+
+@media (width <= 680px) {
+  .modal__text {
+    display: none;
+  }
+
+}
+
+.modal__button {
+  position: absolute;
+  right: 0
+}
+
+.modal__icon-cross {
+  stroke: #fff;
+  transition: stroke var(--transition-time);
+}
+
+.modal__button:active .modal__icon-cross {
+  stroke: #7d7b7b;
+}
